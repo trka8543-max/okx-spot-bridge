@@ -3,6 +3,8 @@ import json
 import time
 import hmac
 import base64
+import hashlib
+
 from datetime import datetime, timezone
 from flask import Flask, request, jsonify
 from flask_cors import CORS
